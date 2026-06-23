@@ -31,8 +31,8 @@ log = "0.4.19"
 macros = { version = "0.1.0", path = "../macros", optional = true }
 once_cell = "1.18.0"
 prometheus = { version = "0.14", features = ["process"] }
-quiche = { version = "0.24.5", features = ["qlog", "boringssl-boring-crate"] }
-rand = "0.8"
+quiche = { version = "0.29.2", features = ["qlog", "boringssl-boring-crate"] }
+rand = "0.10"
 ring = "0.17.12"
 rustls = { version = "0.23.37", features = ["logging"] }
 rustls-native-certs = "0.7"
